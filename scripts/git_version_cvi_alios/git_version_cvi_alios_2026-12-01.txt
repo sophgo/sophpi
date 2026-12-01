@@ -1,0 +1,24 @@
+project_name: osdrv
+commit_id: 450e31ccd8e14dd3503af119007425fedcb83ea0 Merge "[refactor](rgn): drop the dead command-queue code" into phobosX
+
+project_name: osal
+commit_id: 3edf6d684ab31a0d57721f46842ef2496dafbce2 [bug](osal): tune rtt priorities & ion alloc
+
+project_name: cvi_alios
+commit_id: b4cc744e89a82c696c89981fd37eaa189ca67472 [fix](cvi_alios):fix cv190x_boot build after chip package move
+
+project_name: build
+commit_id: 1a7a36182ebafa77764b2c5f86fd82c3c80944db [refactor](cv190x): drop the remaining rtos_cmdqu plumbing
+
+project_name: SensorSupportList
+commit_id: e5f40c9bdc717fa9028b9982cc432dace83b1972 Merge "[feat](sensor): support omnivision ox08d10 sensor"
+
+project_name: cvi_manifest (fetch)
+commit_id: c3eb6d472cdb8e7accc71d1f2de19b0144894f72 [fix](phobosX):sync cvi_alios branch for phobos3
+
+project_name: isp
+commit_id: 0048e4163eb0f7d732a9f962b3b6dc5f0842c540 [fix](isp): fix redefine var error [description ]:NA [root   cause]:NA [JIRA      ID]:NA [chip project]:cv190x [side effects]:NA [Affected *.ko/*.so/*.a] :NA
+
+project_name: cvi_mpi
+commit_id: fad25ff678b8d4cc47ca66f5fc770107c5265ab8 Merge "[feat](self_test): add datafifo reader/writer" into phobosX
+

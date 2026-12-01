@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="origin" fetch="git@github.com:sophgo/" review="git@github.com:sophgo/"/>
+    <default revision="cv190x-v5.x" remote="origin" sync-j="4" clone-depth="1"/>
+
+    <project name="build" path="build"/>
+    <project name="osal" path="osal" revision="master"/>
+    <project name="osdrv" path="osdrv"/>
+    <project name="cvi_mpi" path="cvi_mpi"/>
+    <project name="SensorSupportList" path="build/media/SensorSupportList" revision="master"/>
+    <project name="cvi_alios_open" path="cvi_alios"/>
+</manifest>

@@ -132,6 +132,28 @@ defconfig smart_doorbell_turnkey_180xb
 build_all
 ```
 
+## P3 AliOS SDK 编译步骤
+
+### 获取源码
+
+步骤一:
+
+``` bash
+mkdir -p <WORKSPACE>
+cd <WORKSPACE>
+git clone -b sg200x-evb git@github.com:sophgo/sophpi.git
+./sophpi/scripts/repo_clone.sh --gitclone sophpi/scripts/subtree_cvi_alios.xml
+```
+
+步骤二:
+
+``` bash
+cd cvi_alios
+echo "y" | yoc init
+make smart_doorbell PROJECT=cv1900b CHIP_ARCH=cv190x
+make smart_doorbell PROJECT=cv1901c CHIP_ARCH=cv190x
+```
+
 # NOTE.
 
 TODO
@@ -198,3 +220,9 @@ TODO
 | 版本号  | 版本日期  | 版本更新内容                                      |
 | ------ | --------- | ------------------------------------------------ |
 | v5.3.0 | 2026.11.03 | 1. CVI_RTT（RT-Thread）SDK 首次发布，支持 CV181x / CV180x；2. 新增仓库 cvi_rtt、osal，rt-thread 使用 release_rtt_v530 分支；3. 提供 smart_doorbell、mpi_sample、mpi_ut、tdl_samples、peripherals_test、cv18xx_boot 等 solution；4. SensorSupportList、PanelSupportList 接入 RT-Thread 编译；|
+
+## P3 AliOS SDK 修订记录
+
+| 版本号  | 版本日期  | 版本更新内容                                      |
+| ------ | --------- | ------------------------------------------------ |
+| v1.0 | 2026.12.01 | 1. P3 AliOS SDK 首次发布，支持 CV1900B / CV1901C（riscv64 newlib 工具链）；2. 发布 cvi_alios、cvi_mpi、osdrv、osal、build、SensorSupportList 六个仓库；3. 提供 smart_doorbell solution，支持 PROJECT=cv1900b / cv1901c 编译；|

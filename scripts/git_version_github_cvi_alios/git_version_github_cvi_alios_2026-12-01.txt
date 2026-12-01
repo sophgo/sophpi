@@ -1,0 +1,21 @@
+project_name: osdrv
+commit_id: 060a2be39c371c3af687b6b2441d4abee16789fb osdrv: weekly rls 2026.12.01
+
+project_name: osal
+commit_id: a73ed8ca5647b54c0ef968879bd7aea798eed040 osal: weekly rls 2026.12.01
+
+project_name: cvi_alios_open
+commit_id: 53e6994f7acbc3e8ca7bde7f7aac0c3e3f25662c cvi_alios: weekly rls 2026.12.01
+
+project_name: build
+commit_id: d94ba96dbae908c94751e015b0c4228782061605 build: weekly rls 2026.12.01
+
+project_name: SensorSupportList
+commit_id: 690129b9ddf90e151ad57c7879ff0a1d86ca93f3 SensorSupportList: weekly rls 2026.12.01
+
+project_name: sophpi
+commit_id: d371eaa2bb5cb52a2890ca74a137d5a5ab86d5df sophpi: weekly rls 2026.11.12
+
+project_name: cvi_mpi
+commit_id: 1f827ad606fa07ffeda96bf84e24089f37ba177e cvi_mpi: weekly rls 2026.12.01
+
