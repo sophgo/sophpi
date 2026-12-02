@@ -1,0 +1,21 @@
+project_name: osdrv
+commit_id: d069ca4aad4b66ad4da060c81a715bcf8521c0c0 Merge "[fix](vc_drv): keep JPEG encoder alive on send failure" into phobosX
+
+project_name: osal
+commit_id: a241b5eef07eda32684caa02a57b3c90ee2b808d [feat](osal): add irq trampoline & threaded irq
+
+project_name: cvi_alios
+commit_id: 328f7adac023a3c782f81855cf03fa0f32b8f333 [fix](cv190x): place the M-mode trap stack in DDR
+
+project_name: build
+commit_id: 5f06d81abff5e6c56be3106f3782903a9137df34 [feat](build): compress the RT-Thread image in its 2nd partition
+
+project_name: SensorSupportList
+commit_id: 748c49a7720727e8091e3b8fd867246ed1ca829a [feat](sensor): sc2331 support AOV
+
+project_name: isp
+commit_id: 6517718c000b09e28dadab26cb92f08521805710 [fix](isp_daemon): give ispd2 threads an explicit stack size
+
+project_name: cvi_mpi
+commit_id: ee830192fa1beb6907c47955253575655c0d98cc [Phobos3] venc sample support set venc_log_lv.
+

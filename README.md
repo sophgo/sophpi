@@ -225,4 +225,4 @@ TODO
 
 | 版本号  | 版本日期  | 版本更新内容                                      |
 | ------ | --------- | ------------------------------------------------ |
-| v1.0 | 2026.12.01 | 1. P3 AliOS SDK 首次发布，支持 CV1900B / CV1901C（riscv64 newlib 工具链）；2. 发布 cvi_alios、cvi_mpi、osdrv、osal、build、SensorSupportList 六个仓库；3. 提供 smart_doorbell solution，支持 PROJECT=cv1900b / cv1901c 编译；|
+| v1.0 | 2026.12.02 | 1. P3 AliOS SDK 首次发布，支持 CV1900B / CV1901C（riscv64 newlib 工具链）；2. 发布 cvi_alios、cvi_mpi、osdrv、osal、build、SensorSupportList 六个仓库；3. 提供 smart_doorbell solution，支持 PROJECT=cv1900b / cv1901c 编译；|
