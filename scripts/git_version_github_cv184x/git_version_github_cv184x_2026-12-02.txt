@@ -1,0 +1,75 @@
+project_name: osdrv
+commit_id: 8467098f55e0d64cc5e9489935f0ef889c6c3d2a osdrv: weekly rls 2026.12.02
+
+project_name: osal
+commit_id: 6d1841edecd8fa8567db12f8b56fa26d54d2a515 osal: weekly rls 2026.12.02
+
+project_name: libsophon
+commit_id: 7a2a41390080c429b393c859283bcc24a7202625 libsophon: weekly rls 2026.12.02
+
+project_name: buildroot-2021.05
+commit_id: 5041fdc1f3c1fcf75c529c86ae82cc4242a6f34c buildroot-2021.05: weekly rls 2025.06.27
+
+project_name: freertos
+commit_id: ee68adfb3b95f860ac1e292b2744b2f5607dd374 [docs](freertos):add BSD 2-Clause License in Readme.txt [description ]:NA [root   cause]:NA [JIRA      ID]:https://jira.sophgo.com/browse/CV184XSDK-593 [chip project]:cv184x [side effects]:NA [Affected *.ko/*.so/*.a] :NA
+
+project_name: cvi_rtsp
+commit_id: ba88f18f56be95cb2457fa0a9b246e0240238d0d cvi_rtsp: weekly rls 2025.11.03
+
+project_name: cvi_alios_open
+commit_id: 57534def32500681e6ba81e028a6c3e0bc24d21f cvi_alios: weekly rls 2026.12.02
+
+project_name: build
+commit_id: b8eecbc95f264c086479c93be8a66091c67936eb build: weekly rls 2026.12.02
+
+project_name: PanelSupportList
+commit_id: f8334abd0f3d7c825c43159093d577769a3904d1 PanelSupportList: weekly rls 2026.12.02
+
+project_name: SensorSupportList
+commit_id: 19be421c1abcb5dee87436449de95aaab83a9733 SensorSupportList: weekly rls 2026.12.02
+
+project_name: host-tools
+commit_id: 103c66f126fa98fcaa8b54f37fa06f6b293fd074 host-tools: upload Xuantie-900-gcc-elf-newlib-x86_64-V2.8.1
+
+project_name: oss
+commit_id: a9b8282e46bcacb02cf2592c81ac4d5a58cb8e05 [fix](oss): add sqlite.tar.gz
+
+project_name: isp_tuning
+commit_id: 221d74246185724ad8c0db419a72a4c377413ff1 isp_tuning: weekly rls 2026.12.02
+
+project_name: ive
+commit_id: b8166b022154efc4dc44941913449dd13b694ec0 ive: weekly rls 2025.11.03
+
+project_name: isp-tool-daemon
+commit_id: 017bbaee0dc45dd50e82f18ea91c3c5f935b8509 isp-tool-daemon: weekly rls 2026.12.02
+
+project_name: fsbl
+commit_id: db3cf03e18f4479d0d45581a416ab3edf8098021 fsbl: weekly rls 2026.12.02
+
+project_name: u-boot-2021.10
+commit_id: 0400de910e42f455aaf5b44b10abd0aa6e29ffa7 u-boot-2021.10: weekly rls 2026.12.02
+
+project_name: rt-thread
+commit_id: fdfabb68e14e0619986d63bf9bcfbe3bcb47125d rt-thread: weekly rls 2026.12.02
+
+project_name: ipcamera (fetch)
+commit_id: e577e74ec5322571b830d43b94e19ee54e5f7475 ipcamera: weekly rls 2026.12.02
+
+project_name: ramdisk
+commit_id: b542024ec72e2a9f4355f169a698122d845af402 ramdisk: weekly rls 2026.12.02
+
+project_name: kissfft
+commit_id: 7bce4153c6bc8aba2db0e889e576f9d00505cbe1 README.md: Tweak wording (#100)
+
+project_name: tdl_sdk
+commit_id: 4cec7d46b6fcadfc692707646a56dc6d79143e2c tdl_sdk: weekly rls 2026.12.02
+
+project_name: sophpi
+commit_id: fead07d8d07558b046d79fdca35bb4cac95f67f3 sophpi: weekly rls 2026.12.02
+
+project_name: linux_5.10
+commit_id: ab799cbf82415ce8aeb4145a9917a20c07a5d9bc linux_5.10: weekly rls 2026.12.02
+
+project_name: cvi_mpi
+commit_id: ea5e2bbd76337770d80a4dbfacb5b224487c067c cvi_mpi: weekly rls 2026.12.02
+

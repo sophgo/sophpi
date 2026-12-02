@@ -1,0 +1,159 @@
+project_name: osdrv
+commit_id: 536891583f99aec055a8fc783b741c5caee96c2e [fix][vi&vc]:overflow can be fine
+
+project_name: osal
+commit_id: 9fa5f73578f7e3b049f859cfb23aade8bef98446 [fix](osal_task):fix alios thread exit issue [description ]:NA [root   cause]:NA [JIRA      ID]:NA [chip project]:cv184x [side effects]:NA -------- -------- Change-Id: Ieccc1c4e17e3cadc7391ae9298534ac6804d858e Signed-off-by: siyong.chen <siyong.chen@sophgo.com>
+
+project_name: tpu-bmodel (fetch)
+commit_id: 86ecc937870e014f23fc899306c4764c7d412c97 feat: add run_core for subnet
+
+project_name: tpu-common (fetch)
+commit_id: 45b7d390ee5782b77b60484383ab5de5b8e0c00a Parse version from git tag
+
+project_name: tpu-runtime (fetch)
+commit_id: 8d0b56282227de2253d7295138b015336480afbd add bm1684x2 in bash scripts
+
+project_name: bmodel-zoo (fetch)
+commit_id: c9220367caf5d54be746aa5d075e616ece23d779 just change the net name of abc-combined bmodel, to be distinguished from other abs models
+
+project_name: libsophon
+commit_id: bbbb1ab3d81446d7254903dd892acc3b48c3b30d [fix](driver):gate tpu clk when idle and keep it across STR
+
+project_name: tpu-cpuop (fetch)
+commit_id: 426dc5e61dddc87b8389e841be42ab68e6b3617f remove log for hik
+
+project_name: cvi_rtsp
+commit_id: b95616f234a99c6f1d597eb46987106d254da3f2 [docs](cvi_rtsp):add LICENSE and README.md [description ]:NA [root   cause]:NA [JIRA      ID]:https://jira.sophgo.com/browse/CV184XSDK-593 [chip project]:cv184x [side effects]:NA [Affected *.ko/*.so/*.a] :NA
+
+project_name: cvi_alios
+commit_id: 6f3b9c5deb14eaea9c02b175f2088b284a12f3d8 feat(proc_proxy): serve small-core proc text over IPCMSG
+
+project_name: build
+commit_id: 3ed3fb35e52e7c06d4485683015aa9542c8d871d feat(sys): sync thermal frame-drop API declarations into released cvi_sys.h
+
+project_name: PanelSupportList
+commit_id: 3dc215fe2e66a92e185533792c62efce3bc55c6a feat(build): add RT-Thread SConscript for in-tree integration
+
+project_name: SensorSupportList
+commit_id: b1a966ade96f864a1aff7845b0c45125a1f39f84 [fix](sensor): align ox08d10 sensor name to 0X10805B40 and set bayer format BG
+
+project_name: mediapipe
+commit_id: c9cb281294e89030a6491d4c87fff284818af7d7 [fix](mediapipe): fix build error
+
+project_name: googletest
+commit_id: e2239ee6043f73722e7aa812a459f54a28552929 Googletest export
+
+project_name: eigen
+commit_id: c86165651f02c52df3b5783b50353f992fb40d94 initial commit
+
+project_name: stb
+commit_id: af1a5bc352164740c1cc1354942b1c6b72eacb8a Update bug_report.md
+
+project_name: thttpd
+commit_id: 1bf87adea1646993112451aa9a06301049bbed58 add wasm mime_type to support webAssembly
+
+project_name: flatbuffers
+commit_id: 6da1cf79d90eb242e7da5318241d42279a3df3ba [rust] Add use declarations to Rust-generated bindings for imported FB definitions (#5645)
+
+project_name: libuv
+commit_id: 4a2b2ec91101c08e80a4a25b11c8d674bb5d9002 Add libuv 1.44.1
+
+project_name: curl
+commit_id: dfead1a100864868760cd4337875077727617ef0 [feat] add curl v8.2.1 release. [source] https://curl.se/download/curl-8.2.1.tar.gz No local changes.  Only extracted official release.
+
+project_name: nanomsg (fetch)
+commit_id: cc19ff68b68ebf9d6a2940b31bad23669ebfa403 Revert "fixes #997 Windows IPC Assertion failed: !self->pipesendbuf"
+
+project_name: json-c
+commit_id: dc1ef7d566e0857bb10772e9048198ba46bd1485 Merge pull request #718 from Pawday/master
+
+project_name: cvi-miniz
+commit_id: e532ee97053e7d63f5f97d70c79975430b7fcd3b push source code modify by Evan.zhao 	base on miniz
+
+project_name: nlohmannjson
+commit_id: de080a1a1af4f540501cb5cd708848aabcd99585 initial commit
+
+project_name: cvi-json-c
+commit_id: 99e117d3367f142ed09b703302e440f59c6a3cda remove functions from unused macro definition
+
+project_name: fsck
+commit_id: 7853b17092b899f65e0568dee09820526d84db82 [description ]: fsck tool changed to support sd card with 64GB or larger size [root cause  ]: NA [mantis id   ]: NA [chip project]: NA [confirm test]: NA [side effects]: delete some functions which will allocate large memory
+
+project_name: ffmpeg
+commit_id: 650912c9f4f7857229f73274957b9d99bef4a74b Merge "Add fsync option before close fd"
+
+project_name: miniz
+commit_id: 61a5a68e72461a79b751043eda6eff9b66bf5616 push source code
+
+project_name: openssl
+commit_id: 7bbdb5b7895b5e30a98ef81d6818f779dc59f2da Remove openssl submodules
+
+project_name: oss
+commit_id: f081db00868e7a85ac88ac4abaa9778df7ea70ff [feat](rootfs): add musl arm64 toolchain [description ]:NA [root   cause]:NA [JIRA      ID]:NA [chip project]:NA [side effects]:NA [Affected *.ko/*.so/*.a] :NA
+
+project_name: glog
+commit_id: 42efa4f5447bfd58dc11f356b234658078737e46 [SYSLOG] update syslog channel from user to local6
+
+project_name: opencv
+commit_id: a7160afbc998471dd4bd089ab1430dbd3171ee89 [uclibc] replace -O3 options with -O2 -Os when build with uclibc
+
+project_name: sqlite3
+commit_id: 601f3b084eaaac76e95bdd87fab1c9a9482da5c2 import sqlite3 as 20200918 download release tarball
+
+project_name: opencv (fetch)
+commit_id: f4e3ffb5d5355619f10fea38ba73205e1afc6f92 [uclibc] replace -O3 options with -O2 -Os when build with uclibc
+
+project_name: zlib
+commit_id: e827145fbbe6773408dc7601ef1d063442bed2b9 import zlib 1.2.11
+
+project_name: libwebsockets
+commit_id: 9bf0ae38c86e3d3d6c9bf1e40addaf0384142769 mirror from v4.1-stable (https://github.com/warmcat/libwebsockets.git)
+
+project_name: live555
+commit_id: 11357247c36fc600df52735d5ed9e4da606d3a1d add CFLAGS into COMPILE_OPTS
+
+project_name: cnpy
+commit_id: 05f09a5309b6ed7884af2d7274135d547ee9d84e v230 aarch64 musl
+
+project_name: isp_tuning
+commit_id: ad7c606ad86daf8ddc982c00e043d960c8cc201b [feat](ae): update sensor tuning pqjson for bylv ae params [description ]:sync from Mars3_dev 43ccccd3: cvsens_cv2003/gcore_gc8613 sdr pqjson: u8HighLightLumaThr/u8HighLightBufLumaThr/u8LowLightLumaThr/u8LowLightBufLumaThr/u16AEStrategyThr values become 21-element arrays matching the new ISP_EXPOSURE_ATTR_S layout, definitions gain COUNT=21 + LV TITLE_H; without this pqjson2ccode crashes formatting scalar values against dims=21 profile entries. paired with cvi_mpi/modules/isp AE byLV change of the same Change-Id [root   cause]:NA [JIRA      ID]:NA [chip project]:cv184x [side effects]:NA [Affected *.ko/*.so/*.a] :NA
+
+project_name: tracer
+commit_id: ca2cef2a7684d382bccc1c6ef43c569cc3e2ec97 [scripts] Add scripts
+
+project_name: ive
+commit_id: 7e75ef64393db5613fd298e7965d56a72effed2b fix obtaining method of libtpu_kernel_module.so
+
+project_name: isp-tool-daemon
+commit_id: 7343d5701de564c9a6a18df4a9f073b074728415 [fix](daemon): guard destroy_pipe against NULL pdaemon_pipe [description ]:sync from mars3 410fcb98: create_pipe() returns early when init_comm_vb_pool() fails (second daemon instance while one is running: CVI_VB_SetConf fails because VB pools are already configured) BEFORE pdaemon_pipe is calloc'ed; main()'s ERROR path then unconditionally calls destroy_pipe() which dereferences pdaemon_pipe[i] == NULL -> SIGSEGV (exit 139), and the stdio buffer loss on crash also swallows the clog failure chain. Guard destroy_pipe() with a NULL check (also covers the unchecked calloc OOM path); the teardown-all-entries behavior for partially-initialized pipes is preserved unchanged [root   cause]:destroy_pipe() assumes create_pipe() allocated pdaemon_pipe; every early-return failure path before the calloc violates that assumption [JIRA      ID]:NA [chip project]:cv184x [side effects]:VB-conflict second daemon start now exits gracefully with the full fail chain (CVI_VB_SetConf failed! -> init vb pool fail! -> create pipe fail!) instead of SIGSEGV 139; board-verified: S014 b_exit_code 139 -> 73 with chain present, daemon A unaffected [Affected *.ko/*.so/*.a] :isp_tool_daemon
+
+project_name: fsbl
+commit_id: 0c24b404e88ba668b9c9f83a2a8767bbec82ab3e [fix](ddr): prefer efuse over bonding pkg_type for cv184x DDR identity
+
+project_name: u-boot-2021.10
+commit_id: 3b9fd184d35a9d5c512c049a744a9e1fa2dda890 [perf](mmc):skip tuning and resume FSBL HS200 in SPL for cv184x
+
+project_name: rt-thread
+commit_id: a0daf19caed51dc7f4e3d1ec27dec9f8974aa255 [fix](mbox): fix mbox_reg uninit bug. [description ]:Load access fault in prvQueueISR func [root   cause]:mbox_reg uninit [JIRA      ID]:https://jira.sophgo.com/browse/CV184XSDK-991 [chip project]:CV184X [side effects]:NA [Affected *.ko/*.so/*.a] :NA
+
+project_name: ipcamera
+commit_id: b517679f7cf03f7fad52bccd8c833528bc931886 [fix](ipcamera): implement frame feeding in venc non-bind mode
+
+project_name: ramdisk
+commit_id: cc65a965be23a8dd43fcd9e315dc884595c369b6 [feat](ramdisk):add memtester, fio and perf packages, extend iperf3 to more SDK_VER
+
+project_name: kissfft
+commit_id: 7bce4153c6bc8aba2db0e889e576f9d00505cbe1 README.md: Tweak wording (#100)
+
+project_name: tdl_sdk
+commit_id: 6956a49d2da575c74eeab7252b18edabd60c7637 [fix](tdl_sdk): Validate address and size counts together
+
+project_name: linux_5.10
+commit_id: 4fc2be1e0ad94682af1791acfc0207867b238ef7 [fix](audio):fix get volume value error after setting volume 0 [description ]:NA [root   cause]:NA [JIRA      ID]:NA [chip project]:NA [side effects]:NA
+
+project_name: isp
+commit_id: 83154d23f0b84fa77e5a92374e375cb84ef91bcb [fix](daemon2): harden rpc handlers, fix uaf/leaks [description ]:sync from Mars3_dev 4c129c37: fix review findings in rpc handlers: reject missing/malformed params (reg get/set, i2c read/write, rawreplay, offline replay) with jsonrpc error instead of crash or zero-write; GetMultiplyRAW counts frames not bytes; free old reg dump buffer (240KB/grab leak); fix json refcount uaf in 4 vc handlers; SET api macros check get result; export type mismatch sends NONE then returns; cap tuning bin import at 16MB; rawreplay validates session pipe; SetTopInfo rebind failure returns error; offline replay clamps snprintf walk and blacklists shell metachars in run-cmd args; uart path checks malloc and calls Dump_Init; tokener gets explicit length; size_t punning removed; dead branch and sizeof(macro) fixed; bracketing rolls back on start failure [root   cause]:handlers trusted json params without presence/type checks; json-c refcounts misused around object_add; byte sizes used as frame counts; buffers overwritten without free; binary-in lacked size caps; shell commands built from unvalidated strings [JIRA      ID]:NA [chip project]:cv184x [side effects]:malformed rpc now gets error responses (-32060/-32602/-32603) instead of crash/zero-write; debug run-cmd args containing shell metachars are rejected; wire protocol, public header and success-path behavior unchanged [Affected *.ko/*.so/*.a] :libcvi_ispd2
+
+project_name: cvi_mpi
+commit_id: ac12ce1d1a95f5f5adbecbb39314754f90be14b8 feat(sys): add thermal high-temperature frame-drop monitor and FPS config API
+
