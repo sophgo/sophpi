@@ -13,7 +13,7 @@
     <project name="ramdisk"/>
     <project name="oss" revision="master"/>
     <project name="cvi_mpi"/>
-    <project name="SensorSupportList" path="build/media/SensorSupportList"/>
+    <project name="SensorSupportList" path="build/media/SensorSupportList" revision="master"/>
     <project name="PanelSupportList" path="build/media/PanelSupportList" revision="master"/>
     <project name="isp_tuning"/>
     <project name="ive"/>
